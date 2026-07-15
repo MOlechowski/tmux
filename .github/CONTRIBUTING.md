@@ -23,9 +23,9 @@ Before opening an issue, please ensure that:
 
 Please include the output of:
 
-~~~bash
+```bash
 uname -sp && tmux -V && echo $TERM
-~~~
+```
 
 Also include:
 
@@ -46,27 +46,27 @@ Also include:
 
 Run a separate tmux server with `-f/dev/null` to skip loading `.tmux.conf`:
 
-~~~bash
+```bash
 tmux -Ltest kill-server
 tmux -Ltest -f/dev/null new
-~~~
+```
 
 ## How do I get logs from tmux?
 
 Add `-vv` to tmux to create three log files in the current directory. If you can
 reproduce without a configuration file:
 
-~~~bash
+```bash
 tmux -Ltest kill-server
 tmux -vv -Ltest -f/dev/null new
-~~~
+```
 
 Or if you need your configuration:
 
-~~~base
+```base
 tmux kill-server
 tmux -vv new
-~~~
+```
 
 The log files are:
 
