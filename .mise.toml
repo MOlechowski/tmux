@@ -1,0 +1,2 @@
+[tools]
+"pipx:mdformat" = { version = "1.0.0", uvx_args = "--with mdformat-gfm==1.0.0" }
